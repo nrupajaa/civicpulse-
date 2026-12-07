@@ -1,0 +1,552 @@
+petition_id,title,category,signatures,time,lat,lon,link
+1,Save Lakes,Animals,107,1,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,171,2,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,208,3,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,351,4,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,397,5,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,447,6,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,564,7,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,704,8,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,844,9,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,972,10,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,1011,11,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,1140,12,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,1215,13,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,1252,14,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,1291,15,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,1313,16,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,1406,17,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,1457,18,19.07,72.87,https://www.change.org/p/save-lakes
+1,Save Lakes,Animals,1516,19,19.07,72.87,https://www.change.org/p/save-lakes
+2,Education Reform,Health,78,1,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,129,2,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,211,3,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,313,4,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,410,5,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,457,6,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,527,7,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,605,8,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,679,9,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,804,10,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,871,11,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,1000,12,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,1041,13,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,1065,14,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,1135,15,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,1242,16,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,1358,17,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,1493,18,19.07,72.87,https://www.change.org/p/education-reform
+2,Education Reform,Health,1551,19,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,117,1,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,262,2,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,304,3,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,452,4,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,484,5,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,516,6,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,597,7,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,653,8,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,785,9,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,814,10,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,950,11,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,1005,12,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,1050,13,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,1091,14,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,1162,15,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,1260,16,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,1293,17,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,1407,18,19.07,72.87,https://www.change.org/p/education-reform
+3,Education Reform,Animals,1509,19,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,172,1,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,248,2,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,298,3,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,394,4,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,544,5,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,625,6,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,775,7,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,844,8,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,901,9,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,951,10,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,1050,11,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,1196,12,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,1247,13,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,1391,14,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,1502,15,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,1645,16,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,1693,17,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,1775,18,19.07,72.87,https://www.change.org/p/education-reform
+4,Education Reform,Health,1813,19,19.07,72.87,https://www.change.org/p/education-reform
+5,Clean Air,Policy,152,1,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,285,2,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,357,3,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,424,4,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,510,5,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,630,6,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,678,7,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,789,8,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,839,9,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,972,10,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,1119,11,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,1229,12,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,1307,13,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,1390,14,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,1458,15,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,1569,16,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,1606,17,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,1718,18,19.07,72.87,https://www.change.org/p/clean-air
+5,Clean Air,Policy,1797,19,19.07,72.87,https://www.change.org/p/clean-air
+6,Save Lakes,Animals,117,1,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,181,2,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,307,3,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,336,4,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,463,5,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,485,6,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,628,7,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,695,8,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,728,9,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,789,10,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,931,11,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,977,12,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,1106,13,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,1136,14,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,1263,15,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,1373,16,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,1497,17,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,1575,18,28.61,77.2,https://www.change.org/p/save-lakes
+6,Save Lakes,Animals,1695,19,28.61,77.2,https://www.change.org/p/save-lakes
+7,Education Reform,Health,163,1,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,233,2,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,336,3,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,396,4,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,480,5,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,541,6,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,619,7,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,657,8,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,768,9,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,870,10,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,1006,11,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,1074,12,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,1167,13,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,1305,14,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,1357,15,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,1444,16,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,1528,17,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,1664,18,19.07,72.87,https://www.change.org/p/education-reform
+7,Education Reform,Health,1745,19,19.07,72.87,https://www.change.org/p/education-reform
+8,Animal Safety,Health,167,1,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,200,2,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,337,3,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,394,4,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,476,5,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,601,6,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,644,7,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,777,8,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,801,9,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,942,10,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,1003,11,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,1138,12,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,1226,13,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,1306,14,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,1332,15,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,1398,16,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,1477,17,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,1604,18,19.07,72.87,https://www.change.org/p/animal-safety
+8,Animal Safety,Health,1628,19,19.07,72.87,https://www.change.org/p/animal-safety
+9,Save Lakes,Education,88,1,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,172,2,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,293,3,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,432,4,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,535,5,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,620,6,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,764,7,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,892,8,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,996,9,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,1117,10,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,1194,11,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,1309,12,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,1436,13,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,1462,14,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,1490,15,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,1596,16,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,1652,17,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,1740,18,19.07,72.87,https://www.change.org/p/save-lakes
+9,Save Lakes,Education,1814,19,19.07,72.87,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,98,1,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,233,2,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,331,3,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,405,4,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,499,5,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,605,6,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,685,7,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,819,8,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,842,9,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,969,10,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,1115,11,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,1240,12,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,1287,13,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,1330,14,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,1385,15,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,1469,16,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,1562,17,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,1598,18,12.97,77.59,https://www.change.org/p/save-lakes
+10,Save Lakes,Environment,1662,19,12.97,77.59,https://www.change.org/p/save-lakes
+11,Education Reform,Education,187,1,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,270,2,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,316,3,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,405,4,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,495,5,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,615,6,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,719,7,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,789,8,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,848,9,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,935,10,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,1041,11,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,1074,12,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,1106,13,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,1229,14,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,1256,15,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,1380,16,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,1482,17,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,1576,18,28.61,77.2,https://www.change.org/p/education-reform
+11,Education Reform,Education,1692,19,28.61,77.2,https://www.change.org/p/education-reform
+12,Clean Air,Animals,133,1,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,251,2,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,316,3,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,356,4,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,376,5,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,514,6,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,557,7,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,668,8,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,721,9,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,842,10,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,927,11,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,1004,12,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,1068,13,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,1175,14,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,1311,15,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,1416,16,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,1524,17,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,1668,18,19.07,72.87,https://www.change.org/p/clean-air
+12,Clean Air,Animals,1788,19,19.07,72.87,https://www.change.org/p/clean-air
+13,Healthcare,Animals,187,1,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,251,2,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,309,3,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,361,4,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,471,5,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,509,6,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,534,7,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,673,8,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,810,9,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,930,10,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,954,11,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,1089,12,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,1178,13,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,1286,14,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,1394,15,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,1501,16,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,1573,17,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,1706,18,19.07,72.87,https://www.change.org/p/healthcare
+13,Healthcare,Animals,1808,19,19.07,72.87,https://www.change.org/p/healthcare
+14,Healthcare,Environment,102,1,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,132,2,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,250,3,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,271,4,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,364,5,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,460,6,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,566,7,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,665,8,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,782,9,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,863,10,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,973,11,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,995,12,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,1015,13,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,1072,14,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,1100,15,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,1207,16,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,1346,17,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,1458,18,28.61,77.2,https://www.change.org/p/healthcare
+14,Healthcare,Environment,1511,19,28.61,77.2,https://www.change.org/p/healthcare
+15,Clean Air,Environment,72,1,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,134,2,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,174,3,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,268,4,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,398,5,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,465,6,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,576,7,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,632,8,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,776,9,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,902,10,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,963,11,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,1075,12,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,1146,13,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,1229,14,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,1378,15,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,1402,16,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,1430,17,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,1490,18,28.61,77.2,https://www.change.org/p/clean-air
+15,Clean Air,Environment,1572,19,28.61,77.2,https://www.change.org/p/clean-air
+16,Education Reform,Animals,129,1,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,279,2,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,311,3,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,408,4,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,510,5,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,542,6,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,574,7,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,658,8,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,723,9,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,773,10,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,905,11,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,935,12,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,978,13,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,1057,14,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,1113,15,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,1257,16,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,1322,17,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,1363,18,28.61,77.2,https://www.change.org/p/education-reform
+16,Education Reform,Animals,1461,19,28.61,77.2,https://www.change.org/p/education-reform
+17,Education Reform,Environment,197,1,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,240,2,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,286,3,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,402,4,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,516,5,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,584,6,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,707,7,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,742,8,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,831,9,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,876,10,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,905,11,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,974,12,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,1116,13,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,1214,14,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,1281,15,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,1311,16,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,1386,17,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,1453,18,19.07,72.87,https://www.change.org/p/education-reform
+17,Education Reform,Environment,1561,19,19.07,72.87,https://www.change.org/p/education-reform
+18,Clean Air,Animals,154,1,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,215,2,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,321,3,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,424,4,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,468,5,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,553,6,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,587,7,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,683,8,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,786,9,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,901,10,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,1045,11,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,1146,12,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,1270,13,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,1347,14,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,1408,15,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,1553,16,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,1671,17,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,1765,18,19.07,72.87,https://www.change.org/p/clean-air
+18,Clean Air,Animals,1826,19,19.07,72.87,https://www.change.org/p/clean-air
+19,Clean Air,Health,108,1,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,179,2,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,214,3,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,297,4,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,366,5,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,465,6,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,534,7,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,609,8,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,731,9,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,786,10,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,869,11,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,972,12,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,1076,13,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,1225,14,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,1345,15,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,1377,16,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,1408,17,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,1488,18,12.97,77.59,https://www.change.org/p/clean-air
+19,Clean Air,Health,1613,19,12.97,77.59,https://www.change.org/p/clean-air
+20,Healthcare,Animals,141,1,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,179,2,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,214,3,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,308,4,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,358,5,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,437,6,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,461,7,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,520,8,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,605,9,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,667,10,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,732,11,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,855,12,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,904,13,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,1026,14,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,1050,15,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,1162,16,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,1267,17,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,1294,18,19.07,72.87,https://www.change.org/p/healthcare
+20,Healthcare,Animals,1365,19,19.07,72.87,https://www.change.org/p/healthcare
+21,Clean Air,Environment,121,1,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,251,2,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,377,3,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,467,4,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,536,5,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,594,6,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,727,7,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,778,8,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,867,9,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,984,10,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,1005,11,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,1128,12,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,1179,13,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,1245,14,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,1300,15,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,1413,16,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,1447,17,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,1530,18,19.07,72.87,https://www.change.org/p/clean-air
+21,Clean Air,Environment,1666,19,19.07,72.87,https://www.change.org/p/clean-air
+22,Healthcare,Education,110,1,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,145,2,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,295,3,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,424,4,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,460,5,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,548,6,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,635,7,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,660,8,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,774,9,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,888,10,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,916,11,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,978,12,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,1041,13,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,1109,14,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,1190,15,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,1282,16,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,1403,17,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,1505,18,28.61,77.2,https://www.change.org/p/healthcare
+22,Healthcare,Education,1537,19,28.61,77.2,https://www.change.org/p/healthcare
+23,Clean Air,Policy,183,1,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,328,2,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,415,3,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,552,4,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,635,5,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,731,6,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,793,7,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,868,8,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,986,9,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,1030,10,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,1081,11,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,1156,12,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,1205,13,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,1326,14,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,1458,15,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,1572,16,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,1642,17,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,1666,18,12.97,77.59,https://www.change.org/p/clean-air
+23,Clean Air,Policy,1776,19,12.97,77.59,https://www.change.org/p/clean-air
+24,Animal Safety,Policy,72,1,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,152,2,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,257,3,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,334,4,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,379,5,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,461,6,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,572,7,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,671,8,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,777,9,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,826,10,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,958,11,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,1036,12,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,1102,13,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,1122,14,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,1171,15,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,1235,16,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,1323,17,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,1383,18,12.97,77.59,https://www.change.org/p/animal-safety
+24,Animal Safety,Policy,1527,19,12.97,77.59,https://www.change.org/p/animal-safety
+25,Clean Air,Health,187,1,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,286,2,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,420,3,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,468,4,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,492,5,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,529,6,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,648,7,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,687,8,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,809,9,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,868,10,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,957,11,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,1073,12,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,1147,13,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,1208,14,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,1270,15,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,1292,16,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,1324,17,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,1361,18,28.61,77.2,https://www.change.org/p/clean-air
+25,Clean Air,Health,1428,19,28.61,77.2,https://www.change.org/p/clean-air
+26,Save Lakes,Environment,97,1,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,199,2,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,347,3,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,469,4,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,615,5,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,692,6,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,784,7,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,917,8,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,1067,9,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,1190,10,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,1250,11,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,1370,12,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,1430,13,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,1499,14,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,1532,15,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,1601,16,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,1667,17,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,1698,18,19.07,72.87,https://www.change.org/p/save-lakes
+26,Save Lakes,Environment,1746,19,19.07,72.87,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,165,1,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,214,2,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,234,3,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,351,4,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,483,5,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,538,6,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,652,7,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,730,8,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,801,9,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,856,10,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,997,11,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,1017,12,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,1052,13,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,1201,14,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,1281,15,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,1392,16,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,1498,17,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,1619,18,12.97,77.59,https://www.change.org/p/save-lakes
+27,Save Lakes,Health,1723,19,12.97,77.59,https://www.change.org/p/save-lakes
+28,Education Reform,Policy,152,1,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,185,2,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,226,3,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,305,4,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,430,5,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,475,6,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,544,7,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,677,8,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,793,9,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,829,10,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,972,11,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,1069,12,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,1215,13,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,1280,14,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,1373,15,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,1452,16,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,1575,17,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,1722,18,28.61,77.2,https://www.change.org/p/education-reform
+28,Education Reform,Policy,1767,19,28.61,77.2,https://www.change.org/p/education-reform
+29,Healthcare,Policy,120,1,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,226,2,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,363,3,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,405,4,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,507,5,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,629,6,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,720,7,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,849,8,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,961,9,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,1065,10,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,1088,11,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,1218,12,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,1292,13,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,1424,14,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,1514,15,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,1588,16,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,1694,17,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,1777,18,12.97,77.59,https://www.change.org/p/healthcare
+29,Healthcare,Policy,1863,19,12.97,77.59,https://www.change.org/p/healthcare

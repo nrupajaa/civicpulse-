@@ -1,0 +1,9 @@
+flask
+flask-cors
+werkzeug
+apscheduler
+requests
+beautifulsoup4
+scikit-learn
+vaderSentiment
+pandas
